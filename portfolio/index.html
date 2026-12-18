@@ -1,0 +1,191 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luthfil Afi | Data Analytics & Information Systems</title>
+<meta name="description" content="Explore Muhammad Luthfil Afi’s Power BI dashboard, university booking system and C++ parking terminal. UiTM undergraduate seeking internship opportunities in Malaysia.">
+<style>
+*{box-sizing:border-box}html{background:#0c0c0d;color:#faf6ef;scroll-behavior:smooth}body{font:16px Arial,sans-serif;width:min(88%,1300px);margin:auto}header,main,footer,nav,.actions,aside{display:flex;align-items:center;justify-content:space-between}
+header,footer{min-height:84px;font-size:14px}header{border-bottom:1px solid #302f30}nav{gap:3vw}a{color:inherit;text-decoration:none;transition:.2s}a:hover,summary:hover,span{color:#ff6747}
+strong{font-size:30px;letter-spacing:-2px}main{min-height:calc(95svh - 150px);padding:65px 0;position:relative;isolation:isolate}small,aside,time{font:12px/1.6 monospace;letter-spacing:1.6px;text-transform:uppercase}small{color:#ff7958}
+h1{font-size:min(7.9vw,118px);letter-spacing:-.067em;line-height:.97;margin:.3em 0}
+main img{width:49%;position:absolute;right:0;z-index:-1}
+p{color:#b9b8b8;line-height:1.65;max-width:60ch}main p{max-width:min(490px,44vw);font-size:clamp(16px,1.4vw,20px)}
+.actions{justify-content:start;gap:26px;margin-top:32px;flex-wrap:wrap;font-size:15px}.btn{background:#ff6948;color:#110e0d;font-weight:bold;padding:16px 23px;border-radius:8px}.btn:hover{background:#ff9379;color:#100e0d}header .btn{background:none;border:1px solid #545456;color:white;padding:11px 17px}
+aside,footer,time{color:#aaa}aside{padding:22px 0}
+section,footer,article,details{border-top:1px solid #302f30}section{padding:84px 0}h2{font-size:clamp(40px,5vw,75px);letter-spacing:-.056em;margin:12px 0 42px}article,summary{display:grid;grid-template-columns:26% 1fr;align-items:baseline;padding:26px 0;gap:12px}h3,summary b{font-size:clamp(22px,2.3vw,34px);letter-spacing:-.04em;margin:0}article p{margin-bottom:0}summary{cursor:pointer;grid-template-columns:26% 1fr auto;align-items:center}summary::-webkit-details-marker{display:none}summary:after{content:'+';color:#ff7958;font:32px Arial}details[open] summary:after{content:'−'}details p{margin:0 0 26px calc(26% + 12px)}summary small{display:block;margin-top:8px}#contact h2{margin-bottom:18px}footer{gap:20px}
+@media(prefers-reduced-motion:no-preference){main img{animation:turn 100s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:760px){header{flex-wrap:wrap;padding:16px 0;gap:20px}nav{order:3;width:100%;font-size:13px}main{flex-direction:column;align-items:start;padding:48px 0 0}main p{max-width:100%}main img{position:static;width:min(85%,350px);align-self:center;margin-top:20px}h1{font-size:15.7vw}small,aside,time{font-size:10px;letter-spacing:1px}section{padding:55px 0}article,summary{grid-template-columns:1fr}summary{grid-template-columns:1fr auto}summary time{grid-column:1/-1}details p{margin-left:0}.actions{gap:16px;font-size:14px}.btn{padding:14px}aside{gap:14px}footer{font-size:12px}}
+
+header{position:sticky;top:0;background:#0c0c0df7;z-index:5}nav{gap:clamp(13px,2vw,36px);text-transform:uppercase;font:bold 12px Arial;letter-spacing:1px;color:#aaa}
+nav a[aria-current]{color:white}section,details{scroll-margin-top:82px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}
+.grid svg{display:block;width:100%;background:#19191c;border-radius:12px;margin-bottom:18px;transition:.25s}
+.grid a:hover svg{transform:translateY(-5px)}
+@media(max-width:1050px){header{flex-wrap:wrap;padding:12px 0;gap:12px}nav{order:3;width:100%;flex-wrap:wrap;font-size:11px;gap:12px}section,details{scroll-margin-top:135px}}
+@media(max-width:760px){.grid{grid-template-columns:1fr}nav{justify-content:center;column-gap:18px;row-gap:10px;font-size:10px}nav a{padding:3px 0}}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px}.shots img,.grid img{display:block;width:100%;border-radius:12px;margin-bottom:14px;border:1px solid #323238;transition:.2s}.grid img{aspect-ratio:360/220;object-fit:cover;object-position:top;margin-bottom:18px}.shots a:hover img,.grid a:hover img{transform:translateY(-5px)}@media(max-width:680px){.shots{grid-template-columns:1fr}}
+.shots{grid-template-columns:repeat(6,1fr);gap:22px;font-size:14px}
+.shots a{grid-column:span 2}.shots a:nth-child(-n+2){grid-column:span 3}
+.shots img{aspect-ratio:1.67;object-fit:cover;object-position:top}
+dialog{width:min(1120px,96vw);padding:16px;background:#131315;border:1px solid #38383a;border-radius:16px;color:white}
+dialog::backdrop{background:#000d;backdrop-filter:blur(6px)}
+dialog img{width:100%;height:auto;max-height:68dvh;object-fit:contain;display:block;margin:12px auto}
+dialog div{display:flex;align-items:center;gap:10px}dialog div>*:first-child{margin-right:auto}
+dialog button{background:#262628;color:white;border:1px solid #424242;border-radius:50%;font-size:21px;width:44px;height:44px;cursor:pointer;flex-shrink:0}
+dialog button:hover{background:#ff6948;color:black}
+@media(max-width:680px){.shots{grid-template-columns:1fr 1fr;gap:16px}.shots a:nth-child(n){grid-column:span 1}.shots a:first-child{grid-column:span 2}dialog{font-size:13px;padding:10px}}
+#work2 .shots img,#work0 .shots img,.grid [data-bi] img{aspect-ratio:auto;height:auto} @media(max-width:680px){#work2 .shots a,#work0 .shots a{grid-column:span 2}}@media(min-width:761px){.grid{grid-template-columns:1fr 1fr}#sunshine-inn .shots a{grid-column:span 2}}
+.grid img,#sunshine-inn .shots img{aspect-ratio:1.6;object-fit:contain;background:#141418}
+#certificates h2{font-size:clamp(34px,4.6vw,68px);text-wrap:balance}
+#certificates h3{display:flex;align-items:center;gap:16px;font:700 13px Arial;text-transform:uppercase;letter-spacing:.08em;margin:48px 0 20px}
+#certificates h3:after{content:"";height:1px;background:#333;flex:1}
+#certificates .resume svg{color:#ff805e;width:44px;height:44px;padding:10px;border-radius:8px;border:1px solid #733a2c;background:#291917}
+#certificates h4{font-size:clamp(18px,1.6vw,23px);letter-spacing:-.035em;margin:20px 0 14px}
+#certificates .resume h4{margin:0}
+#certificates p{margin:8px 0 0;font-size:15px}
+.resume,.credentials{border:1px solid #363536;border-radius:10px;display:grid;align-items:center;overflow:hidden}
+.resume{background:#141415;grid-template-columns:auto 1fr auto auto;gap:20px;padding:30px}
+.resume a{font-size:14px;white-space:nowrap}
+.credentials{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));background:#353536;gap:1px;align-items:stretch}
+.credentials>div{padding:30px;background:#101011}
+.credentials>div:hover{background:#171617}
+
+@media(max-width:960px){.resume{grid-template-columns:auto 1fr}.resume div{grid-column:2}.resume .btn{grid-column:1/3;justify-self:start}.resume .save{grid-column:1/3}}
+@media(max-width:620px){.resume,.credentials>div{padding:21px}.resume{gap:16px;grid-template-columns:1fr}.resume div,.resume .btn,.resume .save{grid-column:1}}
+#certificates .credentials{grid-template-columns:repeat(3,minmax(0,1fr))}
+.credentials>div{display:flex;flex-direction:column;padding:clamp(16px,2vw,28px)}
+.certpic{display:grid;place-items:center;background:#1b1b1d;border-radius:7px;padding:12px}
+.certpic img{width:100%;height:clamp(165px,15vw,220px);object-fit:contain;transition:transform .2s}
+.certpic:hover img{transform:scale(1.04)}
+#certificates .credentials p{margin-bottom:24px}
+.certlink{align-self:flex-start;margin-top:auto;padding:12px 15px;border-radius:6px;border:1px solid #484545;font-size:14px}
+.certlink:hover{border-color:#ff7958}
+@media(max-width:900px){#certificates .credentials{grid-template-columns:1fr}.certpic img{height:215px}}@media(min-width:1250px){#certificates .credentials{grid-template-columns:repeat(4,minmax(0,1fr))}.credentials>div{padding:20px}}@media(min-width:650px) and (max-width:900px){#certificates .credentials{grid-template-columns:repeat(2,minmax(0,1fr))}}#involvement h2{font-size:clamp(34px,4.6vw,68px);text-wrap:balance}
+.outreach{display:grid;grid-template-columns:1fr 1fr;border:1px solid #363536;border-radius:10px;background:#363536;gap:1px;overflow:hidden}
+.outreach>div{background:#101011;padding:clamp(22px,3vw,44px)}
+.outreach h3{margin:22px 0 10px}.outreach b{line-height:1.5;font-weight:500;color:#eee1db}.outreach p:last-child{margin-bottom:0}
+@media(max-width:800px){.outreach{grid-template-columns:1fr}}
+@media(min-width:1051px){nav{gap:1.5vw}}
+@media(max-width:760px){section,details{scroll-margin-top:170px}}
+</style><link rel="stylesheet" href="explore.css"><script defer src="explore.js?v=44"></script><link rel="stylesheet" href="folio.css"><script defer src="folio.js?v=47"></script><link rel="stylesheet" href="bits.css?v=46"><link rel="stylesheet" href="night.css?v=48"><script defer src="bits.js?v=48"></script></head>
+<body id="top"><div id="navigation"></div><header><a class="logo" href="#top" aria-label="Home"><svg width="34" height="34" viewBox="0 0 34 34" fill="currentColor"><rect x="2" y="17" width="7" height="15" rx="2"/><rect x="13" y="9" width="7" height="23" rx="2"/><rect x="24" y="1" width="7" height="31" rx="2"/></svg> Luthfil Afi</a><a class="cv" href="Luthfil-Afi-Resume.pdf" target="_blank">Résumé ↗</a><button class="menu" aria-expanded="false" aria-controls="links">Menu <i></i></button><nav id="links"><a href="#top">Home</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#certificates">Certificates</a><a href="#involvement">Involvement</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav></header>
+<main><div id="light-intro" aria-hidden="true"></div><figure aria-hidden="true"><canvas width="900" height="900"></canvas></figure>
+<div class="intro"><small>Data analytics &nbsp; / &nbsp; Web development</small><h1>Muhammad<br><i>Luthfil Afi</i><span>.</span></h1><p>I study Information Systems Management at UiTM. I build Power BI dashboards and web apps that simplify everyday tasks.</p><div class="actions"><a href="#selected" class="btn">View projects ↓</a><a href="#connect">Let’s connect ↓</a></div></div></main>
+<aside><a href="#about">About me ↗</a><div class="available">Open to internships</div><div>Puncak Alam, MY &nbsp; <time></time></div></aside>
+<div id="homeFlow">
+ <div id="selected" class="rise">
+  <div class="flowHead"><h2>Selected projects<span>.</span></h2><a href="#projects">All projects ↗</a></div>
+  <div id="featured"></div>
+ </div>
+ <div id="connect" class="rise">
+  <h2>Let’s<br><em>connect</em><span>.</span></h2>
+  <div class="invite"><p>I’m looking for an internship in data analytics, business intelligence or IT systems. I’d love to hear what your team is working on.</p>
+  <div><a class="btn" href="mailto:luthfilafi@gmail.com">Email me ↗</a><a href="#selected">See my work ↑</a></div></div>
+  <div class="prism" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+ </div>
+ <div class="endLinks"><a href="#top">Luthfil Afi ↑</a><a href="mailto:luthfilafi@gmail.com">luthfilafi@gmail.com</a><a href="https://www.linkedin.com/in/luthfilafi/">LinkedIn ↗</a><a href="https://github.com/luthfilafi-hash">GitHub ↗</a></div>
+</div>
+<section id="about"><div class="bioHero"><div class="bioCopy"><small>About me</small><h2>Muhammad<br><em>Luthfil Afi.</em></h2><p>I study Information Systems Management at UiTM. I use Power BI to explore sales and profitability, and PHP and MySQL to build applications like UniReserve.</p><a href="#journey">My journey ↓</a>　<a href="#skills">My toolkit ↓</a></div><div class="bioImage portrait"><img src="luthfil-about.jpg" alt="Luthfil Afi standing beneath a garden arch"><span>Puncak Alam, Selangor</span></div></div>
+<div id="journey" class="bioJourney"><div><small>Education &amp; experience</small><h3>My <em>journey.</em></h3><a href="Luthfil-Afi-Resume.pdf" target="_blank" rel="noopener">Read my résumé ↗</a></div><ol><li><img class="journeyThumb" src="uitm-campus.jpg" alt="" loading="lazy"><time>Mar 2023 – Jul 2025</time><h4>Diploma in Information Management</h4><b>UiTM Kedah · Sungai Petani</b><p>I completed my diploma with a CGPA of 3.31.</p></li><li><img class="journeyThumb employer" src="wlighting.jpg" alt=""><time>Apr – Dec 2024</time><h4>Store Assistant</h4><b>W Lighting Sdn Bhd</b><p>I helped customers, processed payments and maintained stock records.</p></li><li><img class="journeyThumb employer" src="jmb.png" alt=""><time>Feb – Apr 2025</time><h4>Data Entry Intern</h4><b>JMB Pangsapuri Palma Puteri and Palma Perak</b><p>I updated residential records and organised physical and digital files for the management office.</p></li><li><img class="journeyThumb" src="info-002.jpg" alt="" loading="lazy"><time>Jul 2025</time><h4>Head of Logistics and Technical Bureau</h4><b>INFO POWER · SMPKV Merbok</b><p>I coordinated technical arrangements and helped run information literacy sessions for students with special needs.</p></li><li><img class="journeyThumb employer" src="rurutiki.jpg" alt=""><time>Jul 2025 – Aug 2026</time><h4>Warehouse Assistant</h4><b>Rurutiki · Part-time</b><p>I picked and packed orders, counted stock and reported shortages.</p></li><li><img class="journeyThumb" src="uitm-campus.jpg" alt="" loading="lazy"><time>Oct 2025 – Present</time><h4>Information Systems Management</h4><b>UiTM Puncak Perdana</b><p>I’m studying for a Bachelor of Information Science (Honours). I earned a 3.79 CGPA and made the Dean’s List for two consecutive semesters.</p></li><li><time>Jan – Jul 2026</time><h4>Analytics and application development</h4><b>Academic projects</b><p>I analysed sales and profit in Power BI, programmed parking fees in C++, and built UniReserve using PHP and MySQL.</p><div class="miniProjects"><a href="#work0"><img src="powerbi-1.png" alt="" loading="lazy">Power BI ↗</a><a href="#work2"><img src="terminal1.jpg" alt="" loading="lazy">Parking terminal ↗</a><a href="#work1"><img src="facilities.jpg" alt="" loading="lazy">UniReserve ↗</a></div></li></ol></div><div id="skills"><h2>My <em>toolkit.</em></h2><div class="skillAtlas"><div class="mapHub"><strong>Luthfil Afi</strong><small>Information Systems Management</small></div><div class="tools" role="group" aria-label="Explore my skills"><div class="branch"><h4>Analytics</h4><div><button>Power BI</button><button>DAX</button></div></div><div class="branch"><h4>Databases &amp; tools</h4><div><button>MySQL</button><button>PDO</button><button>phpMyAdmin</button><button>Laragon</button></div></div><div class="branch"><h4>Programming &amp; web</h4><div><button>C++</button><button>PHP</button><button>JavaScript</button><button>HTML</button><button>CSS</button></div></div><div class="branch"><h4>Productivity &amp; design</h4><div><button>Microsoft Office</button><button>Canva</button><button>CapCut</button></div></div></div></div><div id="skillCard" popover="auto" role="dialog" aria-labelledby="skillName">
+<button class="dismissSkill" popovertarget="skillCard" popovertargetaction="hide" aria-label="Close skill">×</button>
+<div id="showcase"></div></div>
+<div class="languages"><small>Languages</small><div>Bahasa Melayu <span>Native</span></div><div>English <span>Intermediate</span></div><div>Italian <span>Basic</span></div></div>
+</div><div id="aboutConnect" class="rise">
+  <h2>Let’s<br><em>connect</em><span>.</span></h2>
+  <div class="invite"><p>I’m looking for an internship in data analytics, business intelligence or IT systems. I’d love to hear what your team is working on.</p>
+  <div><a class="btn" href="mailto:luthfilafi@gmail.com">Email me ↗</a><a href="#projects">See my work ↗</a></div></div>
+  <div class="prism" aria-hidden="true"><div><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+ </div>
+ <div class="endLinks"><a href="#about">Luthfil Afi ↑</a><a href="mailto:luthfilafi@gmail.com">luthfilafi@gmail.com</a><a href="https://www.linkedin.com/in/luthfilafi/">LinkedIn ↗</a><a href="https://github.com/luthfilafi-hash">GitHub ↗</a></div></section>
+<section id="experience"><small>03 / Experience</small><h2>Work history<span>.</span></h2>
+<article><time>Jul 2025 – Aug 2026</time><div><h3>Warehouse Assistant · Rurutiki</h3><p>During my part-time shifts, I counted stock, updated inventory records and reported shortages. I also picked, packed and labelled customer orders for dispatch.</p></div></article>
+<article><time>Feb – Apr 2025</time><div><h3>Data Entry Intern</h3><p>At JMB Pangsapuri Palma Puteri and Palma Perak, I updated residential records in the management system and organised paper and digital files so staff could retrieve them during daily operations.</p></div></article>
+<article><time>Apr – Dec 2024</time><div><h3>Store Assistant · W Lighting Sdn Bhd</h3><p>I worked part-time serving customers, processing payments through the POS system and keeping stock records up to date.</p></div></article></section><section id="projects"><small>04 / Projects</small><h2>Selected projects<span>.</span></h2>
+<details id="work0" open><summary><time>Jan 2026</time><div><b>Executive Analytical Dashboard</b><small>Power BI · DAX</small></div></summary><p>Did higher sales translate into higher profit? I built an interactive dashboard around that question using the Global Superstore dataset. I wrote DAX measures for sales, profit and year-over-year growth so viewers could compare performance over time.</p><p>The report shows RM12.64M in sales and RM1.47M in profit. Standard Class accounted for nearly 60% of sales, and the Consumer segment generated the most profit.</p><div class="shots"><a href="powerbi-1.png" data-slide="0" data-bi><img loading="lazy" src="powerbi-1.png" alt="">Light theme ↗</a><a href="powerbi-2.png" data-slide="1" data-bi><img loading="lazy" src="powerbi-2.png" alt="">Dark theme ↗</a></div></details>
+<details id="work1"><summary><time>Jul 2026</time><div><b>UniReserve</b><small>PHP · MySQL · PDO</small></div></summary><p>I built a university facility booking system from scratch. Users can sign in, reserve a space and report maintenance issues in the same application. I used PHP and PDO to handle database operations in MySQL.</p><div class="shots"><a href="home.jpg" data-slide="0"><img loading="lazy" src="home.jpg" alt="">Booking portal ↗</a><a href="facilities.jpg" data-slide="1"><img loading="lazy" src="facilities.jpg" alt="">Facility directory ↗</a><a href="schedule.jpg" data-slide="2"><img loading="lazy" src="schedule.jpg" alt="">Court scheduler · Sample time slots ↗</a><a href="equipment.jpg" data-slide="3"><img loading="lazy" src="equipment.jpg" alt="">Equipment availability ↗</a><a href="login.jpg" data-slide="4"><img loading="lazy" src="login.jpg" alt="">Student sign-in ↗</a></div></details>
+<details id="work2"><summary><time>Jan 2026</time><div><b>Automated Parking Terminal</b><small>C++ · HTML · CSS · JavaScript</small></div></summary><p>I adapted my C++ parking calculator into a web terminal with 30 bays across two levels. It prevents duplicate registrations and releases the bay after a simulated payment.</p><p>Try the 2½-hour preset. At RM2 per hour, the fee is RM5. Pay with RM10 in simulated cash to see the change and print a receipt.</p><p class="projectLinks"><a class="btn" href="https://luthfilafi-hash.github.io/automated-parking-terminal/" target="_blank" rel="noopener">Visit website ↗</a></p><div class="shots webShots"><a href="terminal1.jpg" data-slide="0"><img loading="lazy" src="terminal1.jpg" alt="">Bay selection and vehicle entry ↗</a>
+<a href="terminal2.jpg" data-slide="1"><img loading="lazy" src="terminal2.jpg" alt="">Parking timer and fee calculation ↗</a>
+<a href="terminal3.jpg" data-slide="2"><img loading="lazy" src="terminal3.jpg" alt="">Cash payment and change ↗</a>
+<a href="terminal4.jpg" data-slide="3"><img loading="lazy" src="terminal4.jpg" alt="">Printable parking receipt ↗</a>
+<a href="terminal5.jpg" data-slide="4"><img loading="lazy" src="terminal5.jpg" alt="">Second-level parking map ↗</a>
+<a href="terminal6.jpg" data-slide="5"><img loading="lazy" src="terminal6.jpg" alt="">Active vehicle sessions ↗</a>
+</div><button class="moreShots" aria-expanded="false">Show all 6 screenshots</button></details><details id="sunshine-inn"><summary><time>Web application</time><div><b>Sunshine Inn Hotel Reservation System</b><small>C++ · HTML · CSS · JavaScript</small></div></summary><p>I turned my C++ hotel reservation system into a web app for guests and staff. Guests can combine rooms in one booking. The app checks capacity, maintenance and overlapping dates before checkout.</p><p>A two-night stay in rooms 301 and 102 costs RM940. The DISCORD code takes 10% off each room, so the staff report shows RM630 and RM216, matching the RM846 receipt.</p><p class="projectLinks"><a class="btn" href="https://luthfilafi-hash.github.io/sunshine-inn/" target="_blank" rel="noopener">Visit website ↗</a></p><div class="shots webShots"><a href="stay1.jpg" data-slide="0"><img loading="lazy" src="stay1.jpg" alt="">Dates and guest count ↗</a>
+<a href="stay2.jpg" data-slide="1"><img loading="lazy" src="stay2.jpg" alt="">Multi-room itinerary ↗</a>
+<a href="stay3.jpg" data-slide="2"><img loading="lazy" src="stay3.jpg" alt="">Discount and cash checkout ↗</a>
+<a href="stay4.jpg" data-slide="3"><img loading="lazy" src="stay4.jpg" alt="">Itemised booking receipt ↗</a>
+<a href="stay5.jpg" data-slide="4"><img loading="lazy" src="stay5.jpg" alt="">Reservations and cancellations ↗</a>
+<a href="stay6.jpg" data-slide="5"><img loading="lazy" src="stay6.jpg" alt="">Revenue by room ↗</a>
+<a href="stay7.jpg" data-slide="6"><img loading="lazy" src="stay7.jpg" alt="">Room settings and maintenance ↗</a>
+</div><button class="moreShots" aria-expanded="false">Show all 7 screenshots</button></details><details id="paradis-gym"><summary><time>Website</time><div><b>Paradis Island Gym</b><small>HTML · CSS · JavaScript</small></div></summary>
+<p>I built a gym website where members can compare trainers, book weekly classes and track attendance. The dashboard uses ApexCharts to show workout activity and peak gym hours.</p><p class="projectLinks"><a class="btn" target="_blank" rel="noopener" href="https://luthfilafi-hash.github.io/paradis-island-gym/">Visit website ↗</a></p>
+<div class="shots webShots"><a href="gymlogin.jpg" data-slide="0"><img src="gymlogin.jpg" alt="" loading="lazy">Member sign-in ↗</a>
+<a href="gymdashboard.jpg" data-slide="1"><img src="gymdashboard.jpg" alt="" loading="lazy">Activity dashboard ↗</a>
+<a href="gymweek.jpg" data-slide="2"><img src="gymweek.jpg" alt="" loading="lazy">Weekly schedule ↗</a>
+</div>
+</details><details id="personal-site"><summary><time>Website</time><div><b>All About Me</b><small>HTML · CSS · JavaScript</small></div></summary>
+<p>I built a seven-page personal website with a rotating photographic homepage. Visitors can explore my education, family and interests through slideshows, music controls and video.</p><p class="projectLinks"><a class="btn" target="_blank" rel="noopener" href="https://luthfilafi-hash.github.io/myportfolio/">Visit website ↗</a></p>
+<div class="shots webShots"><a href="mehome.jpg" data-slide="0"><img src="mehome.jpg" alt="" loading="lazy">Homepage ↗</a>
+<a href="meabout.jpg" data-slide="1"><img src="meabout.jpg" alt="" loading="lazy">About me ↗</a>
+<a href="meeducation.jpg" data-slide="2"><img src="meeducation.jpg" alt="" loading="lazy">Education journey ↗</a>
+</div>
+</details></section><section id="education"><small>05 / Education</small><h2>Academic background<span>.</span></h2>
+<article><time>Oct 2025 – Present</time><div><h3>Bachelor of Information Science (Honours) in Information Systems Management</h3><p>Universiti Teknologi MARA (UiTM), Puncak Perdana</p><p><span>3.79 CGPA · Dean’s List for two consecutive semesters</span></p></div></article>
+<article><time>Mar 2023 – Jul 2025</time><div><h3>Diploma in Information Management</h3><p>UiTM Kedah, Sungai Petani Campus · 3.31 CGPA</p></div></article>
+<article><time>2017 – 2022</time><div><h3>Sijil Pelajaran Malaysia (SPM)</h3><p>SMK Puncak Alam, Selangor</p></div></article></section><section id="certificates"><small>06 / Credentials</small><h2>Certificates &amp; Résumé<span>.</span></h2>
+<h3>Résumé</h3><div class="resume"><svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6M9 16h6"/></svg><div><h4>Muhammad Luthfil Afi Bin Roshafian</h4><p>PDF · Education, experience, projects and skills</p></div><a class="btn" href="Luthfil-Afi-Resume.pdf" target="_blank" rel="noopener">View résumé ↗</a><a class="save" href="Luthfil-Afi-Resume.pdf" download>Download PDF ↓</a></div>
+<h3>Certificates &amp; awards</h3><div id="awardOrbit"></div><div class="credentials"><div><h4>Online Database for Literature</h4><small>Perpustakaan Tun Abdul Razak · UiTM Shah Alam</small><p>19 May 2024</p><a class="certlink" target="_blank" rel="noopener" href="ptar-literature.pdf">View Cert ↗</a></div><div><h4>Mendeley · Effective Citation Management</h4><small>Perpustakaan Tun Abdul Razak · UiTM Shah Alam</small><p>13 October 2026</p><a class="certlink" target="_blank" rel="noopener" href="mendeley.pdf">View Cert ↗</a></div><div><h4>Dean’s Award — Semester 3</h4><small>Faculty of Information Science · UiTM</small><p>Session 1 · 2025/2026</p><a class="certlink" target="_blank" rel="noopener" href="deans-award-3.pdf">View Cert ↗</a></div><div><h4>Dean’s Award — Semester 4</h4><small>Faculty of Information Science · UiTM</small><p>Session 2 · 2025/2026</p><a class="certlink" target="_blank" rel="noopener" href="deans-award-4.pdf">View Cert ↗</a></div><div><h4>AI Safety</h4><small>Ministry of Digital, Malaysia</small><p>25 November 2026 · 40 minutes</p><a class="certlink" target="_blank" rel="noopener" href="ai-safety.pdf">View Cert ↗</a></div><div><h4>Cloud untuk Rakyat</h4><small>Ministry of Digital, Malaysia</small><p>25 November 2026 · 40 minutes</p><a class="certlink" target="_blank" rel="noopener" href="cloud-rakyat.pdf">View Cert ↗</a></div><div><h4>CyberSAFE untuk Rakyat</h4><small>Ministry of Digital, Malaysia</small><p>25 November 2026 · 40 minutes</p><a class="certlink" target="_blank" rel="noopener" href="cybersafe-rakyat.pdf">View Cert ↗</a></div><div><h4>Introduction to Generative AI</h4><small>Ministry of Digital, Malaysia</small><p>25 November 2026 · 30 minutes</p><a class="certlink" target="_blank" rel="noopener" href="generative-ai.pdf">View Cert ↗</a></div><div><h4>AI Nation 2030: The MADANI Approach</h4><small>Ministry of Digital, Malaysia</small><p>24 November 2026 · 30 minutes</p><a class="certlink" target="_blank" rel="noopener" href="ai-nation.pdf">View Cert ↗</a></div><div><h4>Understanding Digital Transformation</h4><small>MyDIGITAL Corporation · Coursera</small><p>15 December 2026</p><a class="certlink" target="_blank" rel="noopener" href="understanding-digital-transformation.pdf">View Cert ↗</a></div><div><h4>AI for Writing and Communicating</h4><small>Google · Coursera</small><p>15 December 2026</p><a class="certlink" target="_blank" rel="noopener" href="ai-for-writing-and-communicating.pdf">View Cert ↗</a></div><div><h4>AI for Data Analysis</h4><small>Google · Coursera</small><p>15 December 2026</p><a class="certlink" target="_blank" rel="noopener" href="ai-for-data-analysis.pdf">View Cert ↗</a></div><div><h4>FortiGate 7.6 Operator Self-Paced</h4><small>Fortinet Training Institute</small><p>17 December 2026</p><a class="certlink" target="_blank" rel="noopener" href="fortinet-fortigate-7.6-operator-self-paced.pdf">View Cert ↗</a></div><div><h4>Cybersecurity and Cloud Fundamentals 1.0</h4><small>Fortinet Training Institute</small><p>16 December 2026</p><a class="certlink" target="_blank" rel="noopener" href="fortinet-cybersecurity-and-cloud-fundamentals-1.0.pdf">View Cert ↗</a></div><div><h4>Introduction to Next Generation Firewall 1.0</h4><small>Fortinet Training Institute</small><p>17 December 2026</p><a class="certlink" target="_blank" rel="noopener" href="fortinet-introduction-to-next-generation-firewall-1.0.pdf">View Cert ↗</a></div></div></section>
+<section id="involvement"><small>07 / Community</small>
+<h2>Involvement &amp; Volunteering<span>.</span></h2>
+<div class="outreach">
+<div><small>Leadership · July 2025</small><h3>INFO POWER</h3>
+<b>Head of Logistics and Technical Bureau</b>
+<p>For my final-year project, I led logistics planning and coordinated technical arrangements for an outreach programme at SMPKV Merbok, a special education vocational school.</p>
+<p>I also facilitated interactive sessions on information literacy for students with special needs.</p></div><div id="infoPhotos"><img class="eventCover" src="info-002.jpg" alt="INFO POWER team"></div></div>
+<div class="outreach" id="neuro"><div><small>Volunteering · Two locations</small><h3>Neuro Wonder Mini Bazaar</h3>
+<b>Taman Melawati and Eco Grandeur, Puncak Alam</b>
+<p>I worked alongside parents to support neurodivergent children and their families through art sessions, toy sales and activities for young entrepreneurs.</p>
+<p>I also helped run open mic performances and group games, including Musical Chairs and Simon Says.</p></div><div id="neuroPhotos"><img class="eventCover" src="neuro-005.jpg" alt="Neuro Wonder Mini Bazaar group"></div>
+</div></section><section id="gallery"><small>08 / Gallery</small><h2>Gallery<span>.</span></h2><div id="dome"></div><p class="hint">Drag to rotate</p></section><section id="contact"><div class="reach"><small>09 / Contact</small><h2>Let’s talk<span>.</span></h2><p>I’m looking for an internship in data analytics, business intelligence or IT systems. If your team is hiring, I’d love to hear about the problems you’re working on.</p><div class="actions"><a class="btn" href="mailto:luthfilafi@gmail.com">luthfilafi@gmail.com ↗</a><a href="https://wa.me/601135297290" target="_blank" rel="noopener noreferrer">WhatsApp · 011-3529 7290 ↗</a><a href="https://www.linkedin.com/in/luthfilafi/">LinkedIn ↗</a><a href="https://github.com/luthfilafi-hash">GitHub ↗</a></div></div><div class="local">
+<canvas width="840" height="840" aria-hidden="true"></canvas>
+<div class="available">Open to internships</div>
+<div class="town">Puncak Alam<br><em>Selangor, Malaysia</em></div>
+<div class="zone"><time id="mytime"></time> MYT</div>
+<a href="Luthfil-Afi-Resume.pdf" download>Download résumé <svg width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.6"><path d="M10 2v11m-5-5 5 5 5-5M3 13v5h14v-5"/></svg></a>
+</div></section><script defer src="local.js"></script><footer>© 2026 Muhammad Luthfil Afi Bin Roshafian<a href="#top">Home ↗</a></footer><dialog aria-label="UniReserve screenshots"><div><small id="count"></small><button aria-label="Close gallery">×</button></div><img alt=""><div><a target="_blank" rel="noopener" aria-live="polite"></a><button aria-label="Previous screenshot">←</button><button aria-label="Next screenshot">→</button></div></dialog>
+<script>
+if(location.hash==='#sunshine-inn')document.getElementById('sunshine-inn').open=true;
+const links=[...document.querySelectorAll('nav a')];
+document.querySelectorAll('.grid a:not([data-slide]):not(.album-photo)').forEach(a=>a.onclick=()=>{document.querySelector(a.hash).open=true});
+
+const viewer=document.querySelector('dialog'); let slides=[], project;
+const [dismiss,prev,next]=viewer.querySelectorAll('button'),photo=viewer.querySelector('img'),label=viewer.querySelector('a');
+let index=0;
+function showSlide(i){
+ index=(i+slides.length)%slides.length;
+ const link=slides[index];
+ photo.src=label.href=link.href;
+ label.textContent=link.textContent;
+ photo.alt=link.textContent.replace(' ↗','');
+ viewer.querySelector('small').textContent=project+' / '+(index+1)+' of '+slides.length;
+}
+document.querySelectorAll('[data-slide]').forEach(a=>a.onclick=e=>{
+ e.preventDefault();
+ const detail=a.closest('details');
+ project=detail.querySelector('summary b').textContent;
+ slides=[...detail.querySelectorAll('.shots a[data-slide]')];
+ viewer.setAttribute('aria-label',project+' screenshots');
+ showSlide(Number(a.dataset.slide));viewer.showModal();
+});
+document.querySelectorAll('.moreShots').forEach(button=>{
+ const original=button.textContent;
+ button.onclick=()=>{
+  const expanded=button.previousElementSibling.classList.toggle('expanded');
+  button.setAttribute('aria-expanded',String(expanded));
+  button.textContent=expanded?'Show fewer screenshots':original;
+  if(!expanded)button.previousElementSibling.scrollIntoView({block:'center'});
+ }
+});
+dismiss.onclick=()=>viewer.close();
+prev.onclick=()=>showSlide(index-1);
+next.onclick=()=>showSlide(index+1);
+viewer.onkeydown=e=>{if(e.key==='ArrowLeft')prev.click();if(e.key==='ArrowRight')next.click()};
+</script></body></html>

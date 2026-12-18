@@ -1,0 +1,69 @@
+@font-face{font-family:DM;src:url(dm.ttf);font-weight:100 1000;font-display:swap}
+:root{--paper:#fff6df;--red:#a10b12;--gold:#ffdb89;background:#1a1112;color:var(--paper);scroll-padding-top:78px}
+body{font-family:DM,sans-serif;width:min(89%,1420px)}
+header,main,aside,section{position:relative;isolation:isolate}
+header,main,aside,#contact{background:var(--red);box-shadow:0 0 0 100vmax var(--red);clip-path:inset(0 -100vmax)}
+header{position:sticky;clip-path:none;box-shadow:none;border:0;min-height:74px;justify-content:flex-end;gap:30px}
+header:before{content:'';position:absolute;inset:0 calc(50% - 50vw);background:var(--red);z-index:-1}
+.logo{font:italic bold 42px Georgia;letter-spacing:-5px;margin-right:auto}
+.logo i,h1 span,header a:hover,aside a:hover,main a:hover{color:var(--gold)}
+.menu,.cv{font:600 13px DM;letter-spacing:.06em;text-transform:uppercase}
+.menu{cursor:pointer;display:flex;align-items:center;gap:14px;background:#4e030880;border:1px solid #fff6df55;padding:13px 21px;border-radius:40px;color:inherit}
+.menu i{width:19px;height:7px;border-block:1px solid}
+.menu[aria-expanded=true] i{height:1px}
+#links{display:none;position:absolute;top:96%;right:0;background:var(--paper);color:var(--red);padding:20px 30px;width:min(370px,100%);border-radius:20px;box-shadow:0 24px 70px #19000055;max-height:78svh;overflow:auto}
+#links.shown{display:grid;grid-template-columns:1fr;gap:0}
+#links a{font:500 22px DM;text-transform:none;letter-spacing:-.04em;color:var(--red);padding:7px;border-bottom:1px solid #a10b1220}
+#links a:hover{padding-left:18px}
+#links a:after{content:'↗';float:right}
+main{min-height:calc(100svh - 144px);padding:4vh 0;display:grid;grid-template-columns:43% 49%;align-items:center;gap:8%;border-block:1px solid #fff6df47}
+figure{margin:0 auto;position:relative;width:min(94%,54vh);aspect-ratio:.785;border:1px solid #ffefd7;border-radius:48% 48% 12px 12px;padding:9px;transform:rotate(-4deg);background:#75080c}
+main figure img{position:static;width:100%;height:100%;display:block;object-fit:cover;object-position:center 23%;border-radius:inherit;filter:grayscale(1) sepia(.28);animation:none;margin:0;transition:filter .5s}
+figure:hover img{filter:none}
+figcaption{position:absolute;bottom:7%;left:5%;right:5%;text-align:center;font:10px monospace;letter-spacing:.12em;color:white;text-shadow:0 1px 4px black}
+figure svg{position:absolute;width:29%;right:-12%;top:12%;color:var(--gold)}
+.intro small,aside,aside time,#contact small{color:var(--paper)}
+h1{font:500 min(12.6vw,20vh,196px)/.79 DM;text-transform:uppercase;letter-spacing:-.085em;margin:.22em 0 .16em -.045em}
+h1 i{font:italic normal 1.09em/.88 Georgia;letter-spacing:-.09em;text-transform:none;color:var(--gold)}
+main p,#contact p{color:#ffefde;font-size:clamp(16px,1.3vw,21px);max-width:42ch;line-height:1.45}
+.btn,header .btn{border-radius:60px;background:var(--paper);color:#76060a;font-weight:600}
+.btn:hover,main .btn:hover{color:#64060a;background:var(--gold);transform:translateY(-3px)}
+aside{min-height:70px}
+section{border-color:#ffffff30}
+h2{font-size:clamp(42px,6vw,100px);font-weight:500;line-height:.98;letter-spacing:-.07em}
+h2 span,small,summary small,summary:hover,a:hover,summary:after{color:var(--gold)}
+#about,#experience,#education,#involvement{background:var(--paper);color:#380e12;box-shadow:0 0 0 100vmax var(--paper);clip-path:inset(0 -100vmax)}
+:is(#about,#experience,#education,#involvement) :is(h2 span,small,time,.chapter a,.milestones b,a:hover){color:var(--red)}
+:is(#about,#experience,#education,#involvement) :is(p,.milestones){color:#594645}
+article,.milestones{border-color:#42121433}
+article{transition:padding .3s}article:hover{padding-left:1%}
+#about .portrait{color:white}#about .portrait small{color:var(--gold)}
+#about button{background:transparent;color:#591018;border-color:#59101855}
+#about button[aria-pressed=true]{background:var(--red);color:white}
+#skills button[aria-pressed=true]{background:var(--gold);border-color:var(--gold)}
+.example,.local{background:radial-gradient(ellipse at right top,#5a1b16,#210f11 72%)}
+.ribbon{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:40px}
+.ribbon button{background:transparent;text-align:left;border:0;padding:0;color:var(--paper);font:500 15px DM;cursor:pointer}
+.ribbon img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover;object-position:top;border-radius:12px;margin-bottom:14px;transition:.4s}
+.ribbon button:hover img{transform:translateY(-6px) rotate(-2deg)}
+@media(prefers-reduced-motion:no-preference){
+figure svg{animation:spinLA 26s linear infinite}
+main{animation:unveil .85s cubic-bezier(.22,.85,.25,1)}
+@keyframes spinLA{to{transform:rotate(360deg)}}
+@keyframes unveil{from{clip-path:inset(0 100% 0 -100vmax)}}
+}
+@media(max-width:760px){
+header{gap:16px;min-height:66px;padding:10px 0}
+main{grid-template-columns:1fr;gap:30px;padding:30px 0;min-height:auto}
+figure{width:min(55vw,265px);aspect-ratio:.9;padding:5px}
+figcaption{display:none}
+.intro{text-align:center}
+h1{font-size:16vw;margin:.25em 0}
+h1 br{display:none}h1 i{margin-left:.18em}
+main p{margin:auto;font-size:15px}
+main .actions{justify-content:center;margin-top:20px}
+aside>div:last-child{display:none}aside .available{font-size:9px}
+.ribbon{grid-template-columns:repeat(2,1fr);gap:24px 12px}.ribbon button{font-size:13px}
+}
+h1{letter-spacing:-.045em}h1 i{letter-spacing:-.055em}
+@media(max-width:760px){h1{font-size:15vw}}
